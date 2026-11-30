@@ -112,6 +112,10 @@ none is present.
 
 ## License
 
-See [LICENSE](./LICENSE) for terms of use.
+Apache License 2.0 — see [LICENSE](./LICENSE) and [NOTICE](./NOTICE). Third-party components are listed in
+[THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
+
+This license covers the device plugin only. The NPU driver, firmware, DX-RT and `dxcli` are distributed separately
+under their own license terms.
 
 Copyright © DEEPX Co., Ltd.
